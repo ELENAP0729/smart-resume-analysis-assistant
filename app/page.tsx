@@ -126,9 +126,7 @@ export default function Page() {
       <p>Analyse a resume against a target job description to measure role fit, identify matched and missing requirements, map evidence from the candidate profile, and generate practical resume optimization suggestions.</p>
     </section>
 
-    <div className="notice">
-      Single-platform version: this app runs on Vercel only. The analysis API is implemented with Next.js API Routes, and history is stored in this browser's local storage.
-    </div>
+
 
     <div className="grid">
       <aside>
